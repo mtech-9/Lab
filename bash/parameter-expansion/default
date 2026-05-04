@@ -1,0 +1,6 @@
+#!/bin/bash
+
+name="Muhammad"
+echo "Hello, ${name:-User}"
+echo "$name"
+
